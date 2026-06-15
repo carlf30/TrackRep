@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Create a TrackRep account, choose your goal, and start logging workouts." />
+    <title>Register | TrackRep</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body class="auth-screen" data-theme="dark">
+    <main class="auth-shell">
+      <section class="auth-panel brand-panel">
+        <div class="brand-badge">TrackRep</div>
+        <h1>Start strong.</h1>
+        <p>Create your account, choose your goal, and get a tracker built for steady progress.</p>
+      </section>
+
+      <section class="auth-panel auth-card">
+        <div class="auth-topline">
+          <span>Create account</span>
+          <button id="guest-theme-toggle" class="ghost-btn small-btn" type="button">Toggle theme</button>
+        </div>
+        <h2>Register</h2>
+        <p class="auth-copy">Use your name, email, and password to get started.</p>
+
+        <form id="register-form" class="stack-form">
+          <div class="field-group">
+            <label for="register-name">Full name</label>
+            <input type="text" id="register-name" placeholder="Full name" required />
+          </div>
+          <div class="field-group">
+            <label for="register-email">Email</label>
+            <input type="email" id="register-email" placeholder="Email" required />
+          </div>
+          <div class="field-group">
+            <label for="register-password">Password</label>
+            <input type="password" id="register-password" placeholder="Password" minlength="6" required />
+          </div>
+          <div class="field-group">
+            <label for="confirm-password">Confirm password</label>
+            <input type="password" id="confirm-password" placeholder="Confirm password" minlength="6" required />
+          </div>
+          <button type="submit">Create account</button>
+        </form>
+
+        <p id="register-message" class="message" aria-live="polite"></p>
+
+        <div class="auth-links-row single-link-row">
+          <a href="./index.html">Already have an account? Login</a>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Reset your TrackRep password in the local demo flow." />
+    <title>Reset Password | TrackRep</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body class="auth-screen" data-theme="dark">
+    <main class="auth-shell auth-shell-single">
+      <section class="auth-panel auth-card wide-card">
+        <div class="auth-topline">
+          <span>Password reset</span>
+          <button id="guest-theme-toggle" class="ghost-btn small-btn" type="button">Toggle theme</button>
+        </div>
+        <h2>Reset your password</h2>
+        <p class="auth-copy">This demo reset flow updates the password locally in your browser.</p>
+
+        <form id="reset-form" class="stack-form">
+          <div class="field-group">
+            <label for="reset-email">Account email</label>
+            <input type="email" id="reset-email" placeholder="Your account email" required />
+          </div>
+          <div class="field-group">
+            <label for="reset-password">New password</label>
+            <input type="password" id="reset-password" placeholder="New password" minlength="6" required />
+          </div>
+          <div class="field-group">
+            <label for="reset-confirm-password">Confirm new password</label>
+            <input type="password" id="reset-confirm-password" placeholder="Confirm new password" minlength="6" required />
+          </div>
+          <button type="submit">Update password</button>
+        </form>
+
+        <p id="reset-message" class="message" aria-live="polite"></p>
+
+        <div class="auth-links-row">
+          <a href="./index.html">Back to login</a>
+          <a href="./register.html">Need an account?</a>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/auth.js"></script>
+  </body>
+</html>

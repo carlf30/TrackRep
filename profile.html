@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Edit your profile, update your fitness goal, and review your account snapshot in TrackRep." />
+    <title>Profile | TrackRep</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body data-theme="dark">
+    <div id="site-header"></div>
+
+    <main class="page-shell">
+      <section class="hero-card compact-hero profile-hero">
+        <div class="profile-avatar" id="profile-avatar" aria-hidden="true">WT</div>
+        <div>
+          <p class="eyebrow">Profile</p>
+          <h1 id="profile-title">Your account</h1>
+          <p id="profile-subcopy" class="hero-copy">Update your name, goal, and personal notes.</p>
+        </div>
+      </section>
+
+      <section class="two-column-grid">
+        <section class="card">
+          <h2>Edit profile</h2>
+          <form id="profile-form" class="stack-form">
+            <div class="field-group">
+              <label for="profile-name">Full name</label>
+              <input type="text" id="profile-name" placeholder="Full name" required />
+            </div>
+            <div class="field-group">
+              <label for="profile-email">Email</label>
+              <input type="email" id="profile-email" placeholder="Email" readonly />
+            </div>
+            <div class="field-group">
+              <label for="profile-goal">Primary goal</label>
+              <select id="profile-goal">
+                <option value="Lose Weight">Lose Weight</option>
+                <option value="Gain Muscle">Gain Muscle</option>
+                <option value="Feel More Confident">Feel More Confident</option>
+                <option value="Build Consistency">Build Consistency</option>
+                <option value="Improve Endurance">Improve Endurance</option>
+                <option value="Get Stronger">Get Stronger</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="profile-custom-goal">Custom goal</label>
+              <input type="text" id="profile-custom-goal" placeholder="Optional custom goal" />
+            </div>
+            <div class="field-group">
+              <label for="profile-bio">Personal note</label>
+              <textarea id="profile-bio" rows="4" placeholder="A short note about what you're working on."></textarea>
+            </div>
+            <button type="submit">Save profile</button>
+          </form>
+          <p id="profile-message" class="message left-message" aria-live="polite"></p>
+        </section>
+
+        <section class="card">
+          <h2>Profile snapshot</h2>
+          <div class="profile-stat-list" id="profile-stats"></div>
+          <div class="button-row top-gap">
+            <a class="button-link" href="./dashboard.html">Back to dashboard</a>
+            <a class="button-link ghost-link" href="./reset.html">Reset password</a>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./src/profile.js"></script>
+  </body>
+</html>

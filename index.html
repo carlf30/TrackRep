@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Log in to TrackRep to track workouts, monitor weight, and build consistent habits." />
+    <title>Login | TrackRep</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body class="auth-screen" data-theme="dark">
+    <main class="auth-shell">
+      <section class="auth-panel brand-panel">
+        <div class="brand-badge">TrackRep</div>
+        <h1>Train with more structure.</h1>
+        <p>Track workouts, monitor body weight, stay motivated, and build consistency with a simple fitness dashboard.</p>
+        <ul class="feature-list compact-list">
+          <li>Workout categories and logs</li>
+          <li>Daily goal-based motivation</li>
+          <li>Progress charts and streaks</li>
+          <li>Profile and theme settings</li>
+        </ul>
+      </section>
+
+      <section class="auth-panel auth-card">
+        <div class="auth-topline">
+          <span>Welcome back</span>
+          <button id="guest-theme-toggle" class="ghost-btn small-btn" type="button">Toggle theme</button>
+        </div>
+        <h2>Login</h2>
+        <p class="auth-copy">Sign in to continue your fitness journey.</p>
+
+        <form id="login-form" class="stack-form">
+          <div class="field-group">
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" placeholder="Email" required />
+          </div>
+          <div class="field-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" placeholder="Password" minlength="6" required />
+          </div>
+          <button type="submit">Login</button>
+        </form>
+
+        <p id="login-message" class="message" aria-live="polite"></p>
+
+        <div class="auth-links-row">
+          <a href="./register.html">Create an account</a>
+          <a href="./reset.html">Forgot password?</a>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/auth.js"></script>
+  </body>
+</html>

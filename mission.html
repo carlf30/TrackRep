@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TrackRep mission page with personalized goals, daily motivation, and quick links into the fitness dashboard." />
+    <title>Mission | TrackRep</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body data-theme="dark">
+    <div id="site-header"></div>
+
+    <main class="page-shell">
+      <section class="hero-card gradient-card">
+        <div>
+          <p class="eyebrow">Mission / home</p>
+          <h1 id="mission-title">Your mission starts here.</h1>
+          <p id="mission-copy" class="hero-copy">Show up consistently and let small wins build into major progress.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button-link mission-cta mission-cta-primary" href="./dashboard.html">
+            <span class="mission-cta-label">Open dashboard</span>
+            <span class="mission-cta-note">Log workouts, track streaks, and review progress.</span>
+          </a>
+          <a class="mission-cta mission-cta-secondary" href="./profile.html">
+            <span class="mission-cta-label">View profile</span>
+            <span class="mission-cta-note">See your goal, weight info, and account settings.</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="stats-grid mission-grid">
+        <article class="card stat-card">
+          <p class="stat-label">Current goal</p>
+          <h2 id="mission-goal">—</h2>
+          <p class="muted">Your tips and prompts are personalized around this goal.</p>
+        </article>
+
+        <article class="card stat-card">
+          <p class="stat-label">Daily motivation</p>
+          <h2 id="mission-tip-title">Today’s focus</h2>
+          <p id="mission-tip" class="muted">Loading tip...</p>
+        </article>
+
+        <article class="card stat-card">
+          <p class="stat-label">Consistency</p>
+          <h2><span id="mission-streak">0</span> day streak</h2>
+          <p id="mission-summary" class="muted">Add workouts in the dashboard to build momentum.</p>
+        </article>
+      </section>
+
+      <section class="card content-card">
+        <h2>Why this app exists</h2>
+        <p>
+          TrackRep is designed to make fitness feel more practical and more personal.
+          It keeps your goal visible, makes logging simple, and helps you see progress with streaks,
+          trends, and weekly snapshots.
+        </p>
+        <div class="button-row">
+          <a class="button-link mission-cta mission-cta-primary compact-cta" href="./dashboard.html">
+            <span class="mission-cta-label">Log today’s workout</span>
+            <span class="mission-cta-note">Keep your streak moving and record today’s session.</span>
+          </a>
+          <a class="mission-cta mission-cta-secondary compact-cta" href="./profile.html">
+            <span class="mission-cta-label">Update your profile</span>
+            <span class="mission-cta-note">Change your name, weight, goal, or theme preferences.</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/mission.js"></script>
+  </body>
+</html>

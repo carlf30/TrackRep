@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Choose your main fitness goal in TrackRep to personalize tips and motivation." />
+    <title>Choose Goal | TrackRep</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body class="auth-screen" data-theme="dark">
+    <main class="auth-shell auth-shell-single">
+      <section class="auth-panel auth-card wide-card">
+        <div class="auth-topline">
+          <span>Personalize your plan</span>
+          <button id="guest-theme-toggle" class="ghost-btn small-btn" type="button">Toggle theme</button>
+        </div>
+        <h2>Your fitness goal</h2>
+        <p class="auth-copy">Choose the goal that best matches what you want from training right now.</p>
+
+        <form id="goal-form" class="stack-form">
+          <div class="field-group">
+            <label for="fitness-goal">Main goal</label>
+            <select id="fitness-goal" required>
+              <option value="">Select a goal</option>
+              <option value="Lose Weight">Lose Weight</option>
+              <option value="Gain Muscle">Gain Muscle</option>
+              <option value="Feel More Confident">Feel More Confident</option>
+              <option value="Build Consistency">Build Consistency</option>
+              <option value="Improve Endurance">Improve Endurance</option>
+              <option value="Get Stronger">Get Stronger</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="custom-goal">Custom goal</label>
+            <input type="text" id="custom-goal" placeholder="Optional custom goal" />
+          </div>
+
+          <button type="submit">Save goal</button>
+        </form>
+
+        <p id="goal-message" class="message" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script type="module" src="./src/goal.js"></script>
+  </body>
+</html>
